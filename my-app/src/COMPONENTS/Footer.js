@@ -1,18 +1,14 @@
 import React from 'react'
+import './Footer.css'  // External CSS file for cleaner styles
+
 export const Footer = () => {
-  let footerStyle ={
-    position: "relative",
-    top :"100vh",
-    width : "100%",
-    border:"2px solid red"
-  }
   return (
-    < footer className ="bg-dark text-light my-4 " style={footerStyle}  >
-      <p className=  "text-center">
-        Copyright &copy; MyTodosList.com
+    <footer className="footer">
+      <p className="footer-text">
+        &copy; {new Date().getFullYear()} MyTodosList.com. All rights reserved.
       </p>
     </footer>
   )
 }
 
-export default Footer;
+export default Footer

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import Map from "./Map";
+import './EmergencyPage.css'; 
 
 function EmergencyPage() {
   const [contacts, setContacts] = useState([]);
